@@ -14,7 +14,7 @@ Currently using the `align` attribute for cell alignment. This attribute is no l
 
 # New Syntax Elements (for PHP Markdown Extra)
 
-HTML 5 introduces new elements, some might want their own syntax. While Markdown doesn't try 
+HTML 5 introduces new elements. While Markdown doesn't try to convey everything that is possible with HTML, some of the new things might benefit having a Markdown-specific syntax.
 
 ## Figures with captions
 
