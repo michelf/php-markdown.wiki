@@ -12,6 +12,10 @@ Currently using the `rev` attribute for back-links. This attribute is no longer 
 
 Currently using the `align` attribute for cell alignment. This attribute is no longer in HTML5.
 
+## Ordered Lists (Extra)
+
+HTML5 brings back attributes like `type` to change the counter in an ordered list. This attribute would be helpful for legal documents. Currently the only solution is to wrap the list in another element and style it with CSS. 
+
 # New Syntax Elements (for PHP Markdown Extra)
 
 HTML 5 introduces new elements. While Markdown doesn't try to convey everything that is possible with HTML, some of the new things might benefit having a Markdown-specific syntax.
