@@ -63,6 +63,16 @@ And we might want to allow the caption to appear below the figure:
 	![image_alt](image_url "image title")
 	[ Figure 1: A simple image ]
 
+### Alternative Figure Using Fence
+
+The Markdown Extra Extended fork has experimental support for `figure` via an [alternative fence using the equals sign](https://github.com/egil/php-markdown-extra-extended#support-for-figure-and-figcaption-tags). 
+
+	=== 
+	![image_alt](image_url)
+	=== [Figure 1: A simple image]
+
+Including a method for attaching classes and possibly IDs to figures would also be helpful. A `figure` containing a `blockquote` might be handled drastically different from a `figure` containing an image or a video. 
+
 ## Table captions
 
 Not really now in HTML5, but if we add captions for figures, it should work the same way for table.
