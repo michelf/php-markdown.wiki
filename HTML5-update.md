@@ -79,4 +79,4 @@ Including a method for attaching classes and possibly IDs to figures would also 
 
 ## Table captions
 
-Not really now in HTML5, but if we add captions for figures, it should work the same way for table.
+Not really new in HTML5, but if we add captions for figures, it should work the same way for table.
