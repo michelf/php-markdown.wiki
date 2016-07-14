@@ -77,6 +77,15 @@ The Markdown Extra Extended fork has experimental support for `figure` via an [a
 
 Including a method for attaching classes and possibly IDs to figures would also be helpful. A `figure` containing a `blockquote` might be handled drastically different from a `figure` containing an image or a video. 
 
+### Alternative Implicit Figure Using Div
+
+The [implicit figure option in Pandoc](http://pandoc.org/README.html#images) may be of interest.
+
 ## Table captions
 
 Not really new in HTML5, but if we add captions for figures, it should work the same way for table.
+
+## Notes / Comments
+
+- There seem to be two or three things here. One is implementing some HTML5 stuff (e.g., figure), and a second is updating the deprecated stuff (e.g., table align). I guess a third thing is how to deal with implementing the first or the second, but the implementation issue of updating the deprecated need not require implementing the new (obviously this point is already made here). Priority might be on the stuff that is deprecated, which would make the task easier, as opposed to one fell swoop. 
+- Also it would be great to have the updates in a way so that whatever might change in terms of the markdown syntax itself a search-and-replace would help with the old stuff out there.
